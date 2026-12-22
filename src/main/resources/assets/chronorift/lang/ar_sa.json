@@ -1,0 +1,16 @@
+{
+  "item.chronorift.rift_clock": "ساعة الفوضى",
+  "item.chronorift.chrono_shard": "شظية الزمن",
+  "mode.chronorift.freeze": "إيقاف الزمن",
+  "mode.chronorift.rewind": "الترجيع",
+  "mode.chronorift.overdrive": "التسريع",
+  "message.chronorift.mode_switch": "الوضع: %s | عدم الاستقرار: %s%%",
+  "message.chronorift.freeze_active": "تم إيقاف الزمن! (%s كائن متجمد)",
+  "message.chronorift.rewind_active": "تم الرجوع 5 ثوانٍ للوراء!",
+  "message.chronorift.rewind_empty": "لا يوجد سجل زمني بعد!",
+  "message.chronorift.overdrive_active": "تسريع زمني! (%s محصول نضج)",
+  "message.chronorift.shard_used": "تم تصفير الانتظار وتخفيض عدم الاستقرار!",
+  "message.chronorift.surge_shield": "انفجار زمني: درع الزمن!",
+  "message.chronorift.surge_rain": "انفجار زمني: مطر شظايا الزمن!",
+  "message.chronorift.surge_shockwave": "انفجار زمني: موجة انعدام الجاذبية!"
+}

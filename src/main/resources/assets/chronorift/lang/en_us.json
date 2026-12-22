@@ -1,0 +1,16 @@
+{
+  "item.chronorift.rift_clock": "Rift Clock",
+  "item.chronorift.chrono_shard": "Chrono Shard",
+  "mode.chronorift.freeze": "Freeze Time",
+  "mode.chronorift.rewind": "Rewind",
+  "mode.chronorift.overdrive": "Overdrive",
+  "message.chronorift.mode_switch": "Mode: %s | Instability: %s%%",
+  "message.chronorift.freeze_active": "TIME FROZEN! (%s entities stopped)",
+  "message.chronorift.rewind_active": "REWOUND 5 SECONDS!",
+  "message.chronorift.rewind_empty": "No timeline history yet!",
+  "message.chronorift.overdrive_active": "OVERDRIVE! (%s crops boosted)",
+  "message.chronorift.shard_used": "Cooldown reset & Instability lowered!",
+  "message.chronorift.surge_shield": "TEMPORAL SURGE: Time Shield!",
+  "message.chronorift.surge_rain": "TEMPORAL SURGE: Chrono Shard Rain!",
+  "message.chronorift.surge_shockwave": "TEMPORAL SURGE: Anti-Gravity Shockwave!"
+}

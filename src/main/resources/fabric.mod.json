@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "chronorift",
+  "version": "${version}",
+  "name": "ChronoRift",
+  "description": "Control time itself! Freeze enemies and projectiles, rewind your past, overdrive your speed, and survive Temporal Surges.",
+  "authors": [
+    "ChronoRift Creator"
+  ],
+  "license": "MIT",
+  "icon": "assets/chronorift/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.chronorift.ChronoRift"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
