@@ -27,7 +27,7 @@ public class ChronoShardItem extends Item {
     public InteractionResult use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
         if (level instanceof ServerLevel serverLevel && player instanceof ServerPlayer serverPlayer) {
-            serverPlayer.getCooldowns().removeCooldown(ModItems.RIFT_CLOCK.getDefaultInstance());
+           serverPlayer.getCooldowns().removeCooldown(serverPlayer.getCooldowns().getCooldownGroup(ModItems.RIFT_CLOCK.getDefaultInstance()));
             serverPlayer.addEffect(new MobEffectInstance(MobEffects.SPEED, 120, 2));
             serverPlayer.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 120, 1));
             ChronoManager.reduceInstability(serverPlayer, 50);
